@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-27T12:47:19.466820Z",
+  "collectedAt": "2026-11-28T22:11:20.570288Z",
   "login": "martinlofranodeoliveira",
   "publicRepositoryCount": 347,
   "repositories": [
@@ -8,7 +8,7 @@
       "description": "Planejador de leituras em português: importe CSL JSON do Zotero, organize a fila e distribua minutos por dia. Local, estático e MIT.",
       "url": "https://github.com/martinlofranodeoliveira/acervo-de-leitura",
       "createdAt": "2026-11-09T01:41:04Z",
-      "pushedAt": "2026-11-09T01:44:56Z",
+      "pushedAt": "2026-11-27T19:55:35Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -18,9 +18,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "be6f3ced211376a20259054ed05839a50647e560",
-          "committedDate": "2026-11-09T01:41:42Z",
-          "url": "https://github.com/martinlofranodeoliveira/acervo-de-leitura/commit/be6f3ced211376a20259054ed05839a50647e560"
+          "oid": "d41991041aaccf7052111585d63950d414a27cd2",
+          "committedDate": "2026-11-27T19:55:16Z",
+          "url": "https://github.com/martinlofranodeoliveira/acervo-de-leitura/commit/d41991041aaccf7052111585d63950d414a27cd2"
         }
       }
     },
@@ -176,7 +176,7 @@
       "description": "Crie padrões para tear manual, confira as duas faces e imprima o cartão de execução.",
       "url": "https://github.com/martinlofranodeoliveira/atelie-de-tecelagem",
       "createdAt": "2026-11-19T12:04:07Z",
-      "pushedAt": "2026-11-19T12:04:14Z",
+      "pushedAt": "2026-11-27T19:55:00Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -186,9 +186,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "7bded20cbb2006b1db813724c0f15484e7912843",
-          "committedDate": "2026-11-19T11:45:31Z",
-          "url": "https://github.com/martinlofranodeoliveira/atelie-de-tecelagem/commit/7bded20cbb2006b1db813724c0f15484e7912843"
+          "oid": "b3eac4acab5bdbca7c4584a4ac6e1e2c55c5ee47",
+          "committedDate": "2026-11-27T19:54:47Z",
+          "url": "https://github.com/martinlofranodeoliveira/atelie-de-tecelagem/commit/b3eac4acab5bdbca7c4584a4ac6e1e2c55c5ee47"
         }
       }
     },
@@ -764,7 +764,7 @@
       "description": "A browser-local React and Three.js workbench for studying one six-face rectangular carton net. A single typed hinge layout drives the editable SVG net, actual articulated 3D faces, paired-edge feedback and portable studies.",
       "url": "https://github.com/martinlofranodeoliveira/carton-hinge-studio",
       "createdAt": "2026-11-08T21:51:28Z",
-      "pushedAt": "2026-11-26T22:07:12Z",
+      "pushedAt": "2026-11-27T21:51:33Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -774,9 +774,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "3b357adba0fddd2e406aa9a8b1d85b787b6d6de7",
-          "committedDate": "2026-11-26T22:07:12Z",
-          "url": "https://github.com/martinlofranodeoliveira/carton-hinge-studio/commit/3b357adba0fddd2e406aa9a8b1d85b787b6d6de7"
+          "oid": "330133dc0d6269f57a117b04543a45160f5179b4",
+          "committedDate": "2026-11-27T19:55:40Z",
+          "url": "https://github.com/martinlofranodeoliveira/carton-hinge-studio/commit/330133dc0d6269f57a117b04543a45160f5179b4"
         }
       }
     },
@@ -1247,7 +1247,7 @@
       "description": "Construtor de palavras cruzadas em português: grade interativa, pistas, atividade e gabarito em SVG/IPUZ. Local, sem conta, código MIT.",
       "url": "https://github.com/martinlofranodeoliveira/cruzadas-de-papel",
       "createdAt": "2026-11-09T06:10:55Z",
-      "pushedAt": "2026-11-09T06:17:07Z",
+      "pushedAt": "2026-11-27T19:55:42Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -1257,9 +1257,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "202936452e03d11cb6704fb329691d4d784fa892",
-          "committedDate": "2026-11-09T06:16:10Z",
-          "url": "https://github.com/martinlofranodeoliveira/cruzadas-de-papel/commit/202936452e03d11cb6704fb329691d4d784fa892"
+          "oid": "ade04d564d59adcd4ed624fbd668672b086fd8e0",
+          "committedDate": "2026-11-27T19:55:23Z",
+          "url": "https://github.com/martinlofranodeoliveira/cruzadas-de-papel/commit/ade04d564d59adcd4ed624fbd668672b086fd8e0"
         }
       }
     },
@@ -2633,7 +2633,7 @@
       "description": "Monte páginas de catálogo com fotos, nomes, referências e preços opcionais. Editor local em português, PNG/SVG, projeto JSON portátil e licença MIT.",
       "url": "https://github.com/martinlofranodeoliveira/folha-de-contato",
       "createdAt": "2026-11-08T21:42:17Z",
-      "pushedAt": "2026-11-26T22:07:20Z",
+      "pushedAt": "2026-11-28T00:22:37Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -2643,9 +2643,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "b62ce8b93f6ed561624e4d3e818d222586c62a3e",
-          "committedDate": "2026-11-26T22:07:20Z",
-          "url": "https://github.com/martinlofranodeoliveira/folha-de-contato/commit/b62ce8b93f6ed561624e4d3e818d222586c62a3e"
+          "oid": "28c0ce8042eca92a721e68532fba7cd80e28d8d1",
+          "committedDate": "2026-11-28T00:22:24Z",
+          "url": "https://github.com/martinlofranodeoliveira/folha-de-contato/commit/28c0ce8042eca92a721e68532fba7cd80e28d8d1"
         }
       }
     },
@@ -2864,7 +2864,7 @@
       "description": "Casa Aberta — Gerador e editor de plantas de casas em português, com medidas em metros, planta 2D, maquete 3D, imagens e vídeo. MIT.",
       "url": "https://github.com/martinlofranodeoliveira/gerador-plantas-casas",
       "createdAt": "2026-11-05T01:48:16Z",
-      "pushedAt": "2026-11-19T12:10:05Z",
+      "pushedAt": "2026-11-27T19:56:18Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -2874,9 +2874,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "c0fe85e2e8bdfca3af978ff57e41736a0b82704a",
-          "committedDate": "2026-11-19T11:07:39Z",
-          "url": "https://github.com/martinlofranodeoliveira/gerador-plantas-casas/commit/c0fe85e2e8bdfca3af978ff57e41736a0b82704a"
+          "oid": "80180a3aea9a6ff8cc76398edafb456971a51739",
+          "committedDate": "2026-11-27T19:55:59Z",
+          "url": "https://github.com/martinlofranodeoliveira/gerador-plantas-casas/commit/80180a3aea9a6ff8cc76398edafb456971a51739"
         }
       }
     },
@@ -3158,7 +3158,7 @@
       "description": "Planejador de canteiros em escala, com validação de corredores e posições, edição local e JSON, CSV e SVG. Português e MIT. LOFRANO TECNOLOGIA.",
       "url": "https://github.com/martinlofranodeoliveira/horta-em-canteiros",
       "createdAt": "2026-11-08T21:59:41Z",
-      "pushedAt": "2026-11-08T21:59:51Z",
+      "pushedAt": "2026-11-27T19:55:35Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -3168,9 +3168,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "0e21194c6d7a0f915f0d246677a4d5e46a2cd578",
-          "committedDate": "2026-11-08T21:59:41Z",
-          "url": "https://github.com/martinlofranodeoliveira/horta-em-canteiros/commit/0e21194c6d7a0f915f0d246677a4d5e46a2cd578"
+          "oid": "c3bf4f981ffc743f641218e9fe1f775cbc877495",
+          "committedDate": "2026-11-27T19:55:21Z",
+          "url": "https://github.com/martinlofranodeoliveira/horta-em-canteiros/commit/c3bf4f981ffc743f641218e9fe1f775cbc877495"
         }
       }
     },
@@ -4397,7 +4397,7 @@
       "description": "Registre vistorias visuais em fotos locais, compare áreas de dano e imprima pranchas de conservação.",
       "url": "https://github.com/martinlofranodeoliveira/mapa-de-danos-do-acervo",
       "createdAt": "2026-11-20T12:10:35Z",
-      "pushedAt": "2026-11-26T22:07:28Z",
+      "pushedAt": "2026-11-27T19:55:22Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4407,9 +4407,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "3e94c5733da505348622f3e6a9783e473178a0ff",
-          "committedDate": "2026-11-26T22:07:27Z",
-          "url": "https://github.com/martinlofranodeoliveira/mapa-de-danos-do-acervo/commit/3e94c5733da505348622f3e6a9783e473178a0ff"
+          "oid": "2ac461679be49224f242e9cb81abc505b21ad31e",
+          "committedDate": "2026-11-27T19:55:07Z",
+          "url": "https://github.com/martinlofranodeoliveira/mapa-de-danos-do-acervo/commit/2ac461679be49224f242e9cb81abc505b21ad31e"
         }
       }
     },
@@ -4418,7 +4418,7 @@
       "description": "Organize convidados e grupos por mesas: capacidades, atribuições manuais, backup JSON, CSV e listas para impressão. Local, português e MIT.",
       "url": "https://github.com/martinlofranodeoliveira/mapa-de-mesas",
       "createdAt": "2026-11-09T04:04:11Z",
-      "pushedAt": "2026-11-09T04:06:52Z",
+      "pushedAt": "2026-11-27T19:56:11Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4428,9 +4428,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "db3b68f968083f2b59f6724e0d7dec6b5769b63a",
-          "committedDate": "2026-11-09T04:04:10Z",
-          "url": "https://github.com/martinlofranodeoliveira/mapa-de-mesas/commit/db3b68f968083f2b59f6724e0d7dec6b5769b63a"
+          "oid": "cfc96d24d6f5817fc469a11f8480cc1a5e5bfbae",
+          "committedDate": "2026-11-27T19:56:03Z",
+          "url": "https://github.com/martinlofranodeoliveira/mapa-de-mesas/commit/cfc96d24d6f5817fc469a11f8480cc1a5e5bfbae"
         }
       }
     },
@@ -4502,7 +4502,7 @@
       "description": "Martin Lofrano | LOFRANO TECNOLOGIA — software sob medida, inteligência artificial, automação e integração de sistemas para empresas.",
       "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira",
       "createdAt": "2025-11-21T01:16:39Z",
-      "pushedAt": "2026-11-26T23:55:16Z",
+      "pushedAt": "2026-11-27T12:47:42Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4512,9 +4512,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "9536f2f467a7e949267de11dd42267bfa16fe0aa",
-          "committedDate": "2026-11-26T23:55:14Z",
-          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/9536f2f467a7e949267de11dd42267bfa16fe0aa"
+          "oid": "33b6568b0971ac34fec02212b151880a6af014f3",
+          "committedDate": "2026-11-27T12:47:41Z",
+          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/33b6568b0971ac34fec02212b151880a6af014f3"
         }
       }
     },
@@ -5258,7 +5258,7 @@
       "description": "Planejador de captação pluvial",
       "url": "https://github.com/martinlofranodeoliveira/planejador-de-captacao-pluvial",
       "createdAt": "2026-11-20T12:12:53Z",
-      "pushedAt": "2026-11-20T12:13:01Z",
+      "pushedAt": "2026-11-27T19:55:42Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -5268,9 +5268,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "fb675f164954f1ad56acd8bed7605bc7ab247fa6",
-          "committedDate": "2026-11-19T17:06:16Z",
-          "url": "https://github.com/martinlofranodeoliveira/planejador-de-captacao-pluvial/commit/fb675f164954f1ad56acd8bed7605bc7ab247fa6"
+          "oid": "84135c04406fd016a4fb11cb504012608d071d61",
+          "committedDate": "2026-11-27T19:55:28Z",
+          "url": "https://github.com/martinlofranodeoliveira/planejador-de-captacao-pluvial/commit/84135c04406fd016a4fb11cb504012608d071d61"
         }
       }
     },
@@ -5342,7 +5342,7 @@
       "description": "Recepção e controle local de presença por busca, código e QR, com correções no histórico, arquivos portáteis e interface em português. MIT.",
       "url": "https://github.com/martinlofranodeoliveira/portaria-local",
       "createdAt": "2026-11-09T04:48:26Z",
-      "pushedAt": "2026-11-26T22:07:37Z",
+      "pushedAt": "2026-11-27T19:56:23Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -5352,9 +5352,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "a007cb04e5893d01626c541903e698ecf3b2dda9",
-          "committedDate": "2026-11-26T22:07:36Z",
-          "url": "https://github.com/martinlofranodeoliveira/portaria-local/commit/a007cb04e5893d01626c541903e698ecf3b2dda9"
+          "oid": "00dd43efe59bc32c90b7882803517b4ac8148a2e",
+          "committedDate": "2026-11-27T19:56:16Z",
+          "url": "https://github.com/martinlofranodeoliveira/portaria-local/commit/00dd43efe59bc32c90b7882803517b4ac8148a2e"
         }
       }
     },
@@ -5594,7 +5594,7 @@
       "description": "Divida despesas por pesos, confira cada centavo e registre acertos. Aplicativo local em português, HTML/CSS/JavaScript, MIT — LOFRANO TECNOLOGIA.",
       "url": "https://github.com/martinlofranodeoliveira/rateio-claro",
       "createdAt": "2026-11-09T08:18:00Z",
-      "pushedAt": "2026-11-09T08:34:46Z",
+      "pushedAt": "2026-11-28T00:23:49Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -5604,9 +5604,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "8ac126b4ec37b33cbd9209a8422e1cc799d4b837",
-          "committedDate": "2026-11-09T08:32:12Z",
-          "url": "https://github.com/martinlofranodeoliveira/rateio-claro/commit/8ac126b4ec37b33cbd9209a8422e1cc799d4b837"
+          "oid": "aaa1d9d033a67d30a6e9ec64f729f0ab7b86d142",
+          "committedDate": "2026-11-28T00:23:42Z",
+          "url": "https://github.com/martinlofranodeoliveira/rateio-claro/commit/aaa1d9d033a67d30a6e9ec64f729f0ab7b86d142"
         }
       }
     },
@@ -6035,7 +6035,7 @@
       "description": "Planejador local de cenas e gravação em português: sequência, duração prevista, referências e projeto portátil. HTML, CSS e JavaScript, sem conta.",
       "url": "https://github.com/martinlofranodeoliveira/roteiro-de-video",
       "createdAt": "2026-11-09T00:04:54Z",
-      "pushedAt": "2026-11-09T00:07:21Z",
+      "pushedAt": "2026-11-28T00:24:33Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -6045,9 +6045,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "2c87c5d103d5fc0070ae8ae26364e9fb6faa8e96",
-          "committedDate": "2026-11-09T00:04:53Z",
-          "url": "https://github.com/martinlofranodeoliveira/roteiro-de-video/commit/2c87c5d103d5fc0070ae8ae26364e9fb6faa8e96"
+          "oid": "cfd6b0b56934fa0e4079c42306a3e20507243552",
+          "committedDate": "2026-11-28T00:24:25Z",
+          "url": "https://github.com/martinlofranodeoliveira/roteiro-de-video/commit/cfd6b0b56934fa0e4079c42306a3e20507243552"
         }
       }
     },
@@ -6287,7 +6287,7 @@
       "description": "Deterministic offline FCFS queue simulation with a browser demo, pure JavaScript engine and fictitious examples.",
       "url": "https://github.com/martinlofranodeoliveira/simulador-de-atendimento",
       "createdAt": "2026-11-19T02:11:06Z",
-      "pushedAt": "2026-11-26T22:07:44Z",
+      "pushedAt": "2026-11-27T19:55:46Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -6297,9 +6297,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "f44662c14547da72e7d47903a940099fe673ff1f",
-          "committedDate": "2026-11-26T22:07:44Z",
-          "url": "https://github.com/martinlofranodeoliveira/simulador-de-atendimento/commit/f44662c14547da72e7d47903a940099fe673ff1f"
+          "oid": "ceac80377b41cacb9343c795fafc777160a98f15",
+          "committedDate": "2026-11-27T19:55:38Z",
+          "url": "https://github.com/martinlofranodeoliveira/simulador-de-atendimento/commit/ceac80377b41cacb9343c795fafc777160a98f15"
         }
       }
     },
