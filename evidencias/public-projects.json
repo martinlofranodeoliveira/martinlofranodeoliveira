@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-11-28T22:11:20.570288Z",
+  "collectedAt": "2026-11-29T12:12:44.599819Z",
   "login": "martinlofranodeoliveira",
-  "publicRepositoryCount": 347,
+  "publicRepositoryCount": 348,
   "repositories": [
     {
       "name": "acervo-de-leitura",
@@ -2986,6 +2986,27 @@
       }
     },
     {
+      "name": "gods-eye-view",
+      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "url": "https://github.com/martinlofranodeoliveira/gods-eye-view",
+      "createdAt": "2026-11-29T10:16:12Z",
+      "pushedAt": "2026-11-29T08:37:11Z",
+      "isFork": true,
+      "isArchived": false,
+      "isPrivate": false,
+      "owner": {
+        "login": "martinlofranodeoliveira"
+      },
+      "defaultBranchRef": {
+        "name": "main",
+        "target": {
+          "oid": "adced13be8f73f8e1aa0793a73991aab458eb8a9",
+          "committedDate": "2026-11-29T05:41:03Z",
+          "url": "https://github.com/martinlofranodeoliveira/gods-eye-view/commit/adced13be8f73f8e1aa0793a73991aab458eb8a9"
+        }
+      }
+    },
+    {
       "name": "gradient-core",
       "description": "sRGB gradient interpolation in linear light: even steps between hex stops. Zero runtime dependencies.",
       "url": "https://github.com/martinlofranodeoliveira/gradient-core",
@@ -4502,7 +4523,7 @@
       "description": "Martin Lofrano | LOFRANO TECNOLOGIA — software sob medida, inteligência artificial, automação e integração de sistemas para empresas.",
       "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira",
       "createdAt": "2025-11-21T01:16:39Z",
-      "pushedAt": "2026-11-27T12:47:42Z",
+      "pushedAt": "2026-11-28T22:11:48Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4512,9 +4533,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "33b6568b0971ac34fec02212b151880a6af014f3",
-          "committedDate": "2026-11-27T12:47:41Z",
-          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/33b6568b0971ac34fec02212b151880a6af014f3"
+          "oid": "859062a1a52c26d0e0ec5966a542ee06371d5f58",
+          "committedDate": "2026-11-28T22:11:47Z",
+          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/859062a1a52c26d0e0ec5966a542ee06371d5f58"
         }
       }
     },

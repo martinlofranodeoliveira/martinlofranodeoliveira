@@ -9,7 +9,7 @@ Código, ferramentas e exemplos públicos. Consulte o README de cada repositóri
 <!-- PUBLIC-PROJECTS:BEGIN -->
 ## Repositórios públicos · atualização automática
 
-**347 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **28/11/2026 às 22:11 UTC**.
+**348 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **29/11/2026 às 12:12 UTC**.
 
 Os oito repositórios criados mais recentemente, com o último commit da branch padrão. As coleções abaixo têm curadoria manual; as validações técnicas estão em [EVIDENCIAS.md](EVIDENCIAS.md).
 
@@ -17,6 +17,7 @@ Os oito repositórios criados mais recentemente, com o último commit da branch 
 
 | Projeto | Descrição pública | Último commit da branch padrão (UTC) |
 | --- | --- | --- |
+| [gods\-eye\-view](https://github.com/martinlofranodeoliveira/gods-eye-view) | God's Eye View: a spy satellite simulator in your browser, except the data is real\. Live open source spatial intelligence on a photorealistic 3D globe\. Official site: godseyeview\.… | [29/11/2026 05:41 · adced13](https://github.com/martinlofranodeoliveira/gods-eye-view/commit/adced13be8f73f8e1aa0793a73991aab458eb8a9) |
 | [firecrawl](https://github.com/martinlofranodeoliveira/firecrawl) | Knowledge infrastructure to make your agents smarter\. Search, scrape and access 550\+ data providers through one API\. | [26/11/2026 01:17 · 68291b7](https://github.com/martinlofranodeoliveira/firecrawl/commit/68291b7a8c27d60b848a58f26e271be808912735) |
 | [dsh\-superagent\-prototype](https://github.com/martinlofranodeoliveira/dsh-superagent-prototype) | Towards a More Autonomous Agent System | [31/10/2026 12:06 · 8c32a9d](https://github.com/martinlofranodeoliveira/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4) |
 | [deepseek\-harness](https://github.com/martinlofranodeoliveira/deepseek-harness) | DeepSeek Harness: Everything is a Plugin\. | [22/11/2026 08:50 · 4b399c3](https://github.com/martinlofranodeoliveira/deepseek-harness/commit/4b399c39a6d1479cd84ca591b4d7c88e24d38a96) |
@@ -24,7 +25,6 @@ Os oito repositórios criados mais recentemente, com o último commit da branch 
 | [mapa\-canais\-ensaio\-musical](https://github.com/martinlofranodeoliveira/mapa-canais-ensaio-musical) | Confira canais solicitados e montados por sessão e sinalize ajustes antes do ensaio de som\. | [23/11/2026 22:05 · f2a6eac](https://github.com/martinlofranodeoliveira/mapa-canais-ensaio-musical/commit/f2a6eacf5f2e5b38593219ccd6693a505b7c03a7) |
 | [fechamento\-lotes\-impressao](https://github.com/martinlofranodeoliveira/fechamento-lotes-impressao) | Compare folhas pedidas, produzidas e aproveitadas e registre a conferência da prova de cada lote\. | [23/11/2026 21:59 · 5f09c25](https://github.com/martinlofranodeoliveira/fechamento-lotes-impressao/commit/5f09c25757c7746d1db6cbe97c57998616189d88) |
 | [fechamento\-romaneio\-cestas\-cooperativa](https://github.com/martinlofranodeoliveira/fechamento-romaneio-cestas-cooperativa) | Confere entregas de cestas, retorno de caixas retornáveis e revisão de romaneios por ponto de retirada\. | [22/11/2026 14:35 · 22852de](https://github.com/martinlofranodeoliveira/fechamento-romaneio-cestas-cooperativa/commit/22852de8ccc54e443a63279e2071360fb84c1c82) |
-| [conferencia\-lotes\-dados\-abertos](https://github.com/martinlofranodeoliveira/conferencia-lotes-dados-abertos) | Compare contagens de origem e saída e acompanhe a conferência de metadados e de conteúdo sensível\. | [22/11/2026 06:34 · 397e833](https://github.com/martinlofranodeoliveira/conferencia-lotes-dados-abertos/commit/397e83364bed6ef33a03626bd50c600cfbeb7e5a) |
 
 <!-- PUBLIC-PROJECTS:END -->
 
