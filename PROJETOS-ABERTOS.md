@@ -9,7 +9,7 @@ Código, ferramentas e exemplos públicos. Consulte o README de cada repositóri
 <!-- PUBLIC-PROJECTS:BEGIN -->
 ## Repositórios públicos · atualização automática
 
-**348 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **01/12/2026 às 05:54 UTC**.
+**350 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **04/12/2026 às 08:45 UTC**.
 
 Os oito repositórios criados mais recentemente, com o último commit da branch padrão. As coleções abaixo têm curadoria manual; as validações técnicas estão em [EVIDENCIAS.md](EVIDENCIAS.md).
 
@@ -17,14 +17,14 @@ Os oito repositórios criados mais recentemente, com o último commit da branch 
 
 | Projeto | Descrição pública | Último commit da branch padrão (UTC) |
 | --- | --- | --- |
+| [strix](https://github.com/martinlofranodeoliveira/strix) | Open\-source AI penetration testing tool to find and fix your app’s vulnerabilities\. | [30/11/2026 23:01 · e458d8a](https://github.com/martinlofranodeoliveira/strix/commit/e458d8a76152c34f35965326cf484f7803be923f) |
+| [openbot](https://github.com/martinlofranodeoliveira/openbot) | A local\-first desktop workspace for persistent AI teammates\. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent\-to\-agent… | [01/12/2026 23:32 · 5bc376e](https://github.com/martinlofranodeoliveira/openbot/commit/5bc376e4d778c0ff98833aae9266706a18f75935) |
 | [gods\-eye\-view](https://github.com/martinlofranodeoliveira/gods-eye-view) | God's Eye View: a spy satellite simulator in your browser, except the data is real\. Live open source spatial intelligence on a photorealistic 3D globe\. Official site: godseyeview\.… | [29/11/2026 05:41 · adced13](https://github.com/martinlofranodeoliveira/gods-eye-view/commit/adced13be8f73f8e1aa0793a73991aab458eb8a9) |
 | [firecrawl](https://github.com/martinlofranodeoliveira/firecrawl) | Knowledge infrastructure to make your agents smarter\. Search, scrape and access 550\+ data providers through one API\. | [26/11/2026 01:17 · 68291b7](https://github.com/martinlofranodeoliveira/firecrawl/commit/68291b7a8c27d60b848a58f26e271be808912735) |
 | [dsh\-superagent\-prototype](https://github.com/martinlofranodeoliveira/dsh-superagent-prototype) | Towards a More Autonomous Agent System | [31/10/2026 12:06 · 8c32a9d](https://github.com/martinlofranodeoliveira/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4) |
 | [deepseek\-harness](https://github.com/martinlofranodeoliveira/deepseek-harness) | DeepSeek Harness: Everything is a Plugin\. | [22/11/2026 08:50 · 4b399c3](https://github.com/martinlofranodeoliveira/deepseek-harness/commit/4b399c39a6d1479cd84ca591b4d7c88e24d38a96) |
 | [preparo\-paineis\-exposicao](https://github.com/martinlofranodeoliveira/preparo-paineis-exposicao) | Acompanhe a disponibilidade de painéis e suportes por área e localize conjuntos sem mapa de montagem\. | [23/11/2026 22:12 · eaa7197](https://github.com/martinlofranodeoliveira/preparo-paineis-exposicao/commit/eaa7197b465f2c50c72435d986849aebf9f55513) |
 | [mapa\-canais\-ensaio\-musical](https://github.com/martinlofranodeoliveira/mapa-canais-ensaio-musical) | Confira canais solicitados e montados por sessão e sinalize ajustes antes do ensaio de som\. | [23/11/2026 22:05 · f2a6eac](https://github.com/martinlofranodeoliveira/mapa-canais-ensaio-musical/commit/f2a6eacf5f2e5b38593219ccd6693a505b7c03a7) |
-| [fechamento\-lotes\-impressao](https://github.com/martinlofranodeoliveira/fechamento-lotes-impressao) | Compare folhas pedidas, produzidas e aproveitadas e registre a conferência da prova de cada lote\. | [23/11/2026 21:59 · 5f09c25](https://github.com/martinlofranodeoliveira/fechamento-lotes-impressao/commit/5f09c25757c7746d1db6cbe97c57998616189d88) |
-| [fechamento\-romaneio\-cestas\-cooperativa](https://github.com/martinlofranodeoliveira/fechamento-romaneio-cestas-cooperativa) | Confere entregas de cestas, retorno de caixas retornáveis e revisão de romaneios por ponto de retirada\. | [22/11/2026 14:35 · 22852de](https://github.com/martinlofranodeoliveira/fechamento-romaneio-cestas-cooperativa/commit/22852de8ccc54e443a63279e2071360fb84c1c82) |
 
 <!-- PUBLIC-PROJECTS:END -->
 

@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-01T05:54:56.139391Z",
+  "collectedAt": "2026-12-04T08:45:17.004428Z",
   "login": "martinlofranodeoliveira",
-  "publicRepositoryCount": 348,
+  "publicRepositoryCount": 350,
   "repositories": [
     {
       "name": "acervo-de-leitura",
@@ -4523,7 +4523,7 @@
       "description": "Martin Lofrano | LOFRANO TECNOLOGIA — software sob medida, inteligência artificial, automação e integração de sistemas para empresas.",
       "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira",
       "createdAt": "2025-11-21T01:16:39Z",
-      "pushedAt": "2026-11-29T22:12:21Z",
+      "pushedAt": "2026-12-01T05:55:22Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4533,9 +4533,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "0510977f067282d83e2d050b3917d7d5fc6a841a",
-          "committedDate": "2026-11-29T22:12:19Z",
-          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/0510977f067282d83e2d050b3917d7d5fc6a841a"
+          "oid": "8a79857591164ef75b9bee6f28d8d0312174ef89",
+          "committedDate": "2026-12-01T05:55:20Z",
+          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/8a79857591164ef75b9bee6f28d8d0312174ef89"
         }
       }
     },
@@ -5019,6 +5019,27 @@
           "oid": "0f22f1ed315ae18e93d92388c295068c29765733",
           "committedDate": "2026-11-05T03:05:12Z",
           "url": "https://github.com/martinlofranodeoliveira/openapi-example-check/commit/0f22f1ed315ae18e93d92388c295068c29765733"
+        }
+      }
+    },
+    {
+      "name": "openbot",
+      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "url": "https://github.com/martinlofranodeoliveira/openbot",
+      "createdAt": "2026-12-02T01:43:37Z",
+      "pushedAt": "2026-12-02T01:42:03Z",
+      "isFork": true,
+      "isArchived": false,
+      "isPrivate": false,
+      "owner": {
+        "login": "martinlofranodeoliveira"
+      },
+      "defaultBranchRef": {
+        "name": "main",
+        "target": {
+          "oid": "5bc376e4d778c0ff98833aae9266706a18f75935",
+          "committedDate": "2026-12-01T23:32:51Z",
+          "url": "https://github.com/martinlofranodeoliveira/openbot/commit/5bc376e4d778c0ff98833aae9266706a18f75935"
         }
       }
     },
@@ -6699,6 +6720,27 @@
           "oid": "2e55c3601a34e8a3b01d360ab8571d23d41f8bcf",
           "committedDate": "2026-11-05T07:46:38Z",
           "url": "https://github.com/martinlofranodeoliveira/stripe-recovery-kit/commit/2e55c3601a34e8a3b01d360ab8571d23d41f8bcf"
+        }
+      }
+    },
+    {
+      "name": "strix",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "url": "https://github.com/martinlofranodeoliveira/strix",
+      "createdAt": "2026-12-02T13:11:06Z",
+      "pushedAt": "2026-12-02T12:09:27Z",
+      "isFork": true,
+      "isArchived": false,
+      "isPrivate": false,
+      "owner": {
+        "login": "martinlofranodeoliveira"
+      },
+      "defaultBranchRef": {
+        "name": "main",
+        "target": {
+          "oid": "e458d8a76152c34f35965326cf484f7803be923f",
+          "committedDate": "2026-11-30T23:01:03Z",
+          "url": "https://github.com/martinlofranodeoliveira/strix/commit/e458d8a76152c34f35965326cf484f7803be923f"
         }
       }
     },
