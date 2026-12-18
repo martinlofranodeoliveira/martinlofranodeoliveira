@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-18T00:48:30.085186Z",
+  "collectedAt": "2026-12-18T09:51:26.361188Z",
   "login": "martinlofranodeoliveira",
-  "publicRepositoryCount": 350,
+  "publicRepositoryCount": 351,
   "repositories": [
     {
       "name": "acervo-de-leitura",
@@ -4523,7 +4523,7 @@
       "description": "Martin Lofrano | LOFRANO TECNOLOGIA — software sob medida, inteligência artificial, automação e integração de sistemas para empresas.",
       "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira",
       "createdAt": "2025-11-21T01:16:39Z",
-      "pushedAt": "2026-12-17T19:49:01Z",
+      "pushedAt": "2026-12-18T00:48:53Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4533,9 +4533,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "88927510b585ca055d76f9ffdeb9f577da2351cd",
-          "committedDate": "2026-12-17T19:48:59Z",
-          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/88927510b585ca055d76f9ffdeb9f577da2351cd"
+          "oid": "02baca9b34505844168d0432b65487dadacfd029",
+          "committedDate": "2026-12-18T00:48:52Z",
+          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/02baca9b34505844168d0432b65487dadacfd029"
         }
       }
     },
@@ -5040,6 +5040,27 @@
           "oid": "5bc376e4d778c0ff98833aae9266706a18f75935",
           "committedDate": "2026-12-01T23:32:51Z",
           "url": "https://github.com/martinlofranodeoliveira/openbot/commit/5bc376e4d778c0ff98833aae9266706a18f75935"
+        }
+      }
+    },
+    {
+      "name": "opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "url": "https://github.com/martinlofranodeoliveira/opensky",
+      "createdAt": "2026-12-18T01:46:48Z",
+      "pushedAt": "2026-12-18T01:23:30Z",
+      "isFork": true,
+      "isArchived": false,
+      "isPrivate": false,
+      "owner": {
+        "login": "martinlofranodeoliveira"
+      },
+      "defaultBranchRef": {
+        "name": "main",
+        "target": {
+          "oid": "e94a0f1e2f2aa6c7d9f093c74700654db13e12df",
+          "committedDate": "2026-12-17T17:53:04Z",
+          "url": "https://github.com/martinlofranodeoliveira/opensky/commit/e94a0f1e2f2aa6c7d9f093c74700654db13e12df"
         }
       }
     },
