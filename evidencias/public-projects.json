@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-23T01:29:02.988318Z",
+  "collectedAt": "2026-12-23T10:28:20.130069Z",
   "login": "martinlofranodeoliveira",
-  "publicRepositoryCount": 351,
+  "publicRepositoryCount": 352,
   "repositories": [
     {
       "name": "acervo-de-leitura",
@@ -4523,7 +4523,7 @@
       "description": "Martin Lofrano | LOFRANO TECNOLOGIA — software sob medida, inteligência artificial, automação e integração de sistemas para empresas.",
       "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira",
       "createdAt": "2025-11-21T01:16:39Z",
-      "pushedAt": "2026-12-22T20:54:16Z",
+      "pushedAt": "2026-12-23T01:29:24Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4533,9 +4533,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "fdcb38fda218d7c995956276b30080f041ac9156",
-          "committedDate": "2026-12-22T20:54:14Z",
-          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/fdcb38fda218d7c995956276b30080f041ac9156"
+          "oid": "289beded70cc66d7906136b19322914744d0a763",
+          "committedDate": "2026-12-23T01:29:23Z",
+          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/289beded70cc66d7906136b19322914744d0a763"
         }
       }
     },
@@ -4998,6 +4998,27 @@
           "oid": "5d895b1f0fce36d81987c2943a3aa6f05806705f",
           "committedDate": "2026-11-05T12:08:28Z",
           "url": "https://github.com/martinlofranodeoliveira/offline-dependency-capsule/commit/5d895b1f0fce36d81987c2943a3aa6f05806705f"
+        }
+      }
+    },
+    {
+      "name": "open-higgsfield",
+      "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+      "url": "https://github.com/martinlofranodeoliveira/open-higgsfield",
+      "createdAt": "2026-12-23T03:05:43Z",
+      "pushedAt": "2026-09-17T01:53:26Z",
+      "isFork": true,
+      "isArchived": false,
+      "isPrivate": false,
+      "owner": {
+        "login": "martinlofranodeoliveira"
+      },
+      "defaultBranchRef": {
+        "name": "main",
+        "target": {
+          "oid": "b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf",
+          "committedDate": "2026-09-17T01:49:28Z",
+          "url": "https://github.com/martinlofranodeoliveira/open-higgsfield/commit/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf"
         }
       }
     },

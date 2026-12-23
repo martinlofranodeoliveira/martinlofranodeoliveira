@@ -9,7 +9,7 @@ Código, ferramentas e exemplos públicos. Consulte o README de cada repositóri
 <!-- PUBLIC-PROJECTS:BEGIN -->
 ## Repositórios públicos · atualização automática
 
-**351 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **23/12/2026 às 01:29 UTC**.
+**352 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **23/12/2026 às 10:28 UTC**.
 
 Os oito repositórios criados mais recentemente, com o último commit da branch padrão. As coleções abaixo têm curadoria manual; as validações técnicas estão em [EVIDENCIAS.md](EVIDENCIAS.md).
 
@@ -17,6 +17,7 @@ Os oito repositórios criados mais recentemente, com o último commit da branch 
 
 | Projeto | Descrição pública | Último commit da branch padrão (UTC) |
 | --- | --- | --- |
+| [open\-higgsfield](https://github.com/martinlofranodeoliveira/open-higgsfield) | A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery\. | [17/09/2026 01:49 · b16a0ef](https://github.com/martinlofranodeoliveira/open-higgsfield/commit/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf) |
 | [opensky](https://github.com/martinlofranodeoliveira/opensky) | The best open\-source alternative to OpenAI Skydive for macOS, Windows and Linux\. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and… | [17/12/2026 17:53 · e94a0f1](https://github.com/martinlofranodeoliveira/opensky/commit/e94a0f1e2f2aa6c7d9f093c74700654db13e12df) |
 | [strix](https://github.com/martinlofranodeoliveira/strix) | Open\-source AI penetration testing tool to find and fix your app’s vulnerabilities\. | [30/11/2026 23:01 · e458d8a](https://github.com/martinlofranodeoliveira/strix/commit/e458d8a76152c34f35965326cf484f7803be923f) |
 | [openbot](https://github.com/martinlofranodeoliveira/openbot) | A local\-first desktop workspace for persistent AI teammates\. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent\-to\-agent… | [01/12/2026 23:32 · 5bc376e](https://github.com/martinlofranodeoliveira/openbot/commit/5bc376e4d778c0ff98833aae9266706a18f75935) |
@@ -24,7 +25,6 @@ Os oito repositórios criados mais recentemente, com o último commit da branch 
 | [firecrawl](https://github.com/martinlofranodeoliveira/firecrawl) | Knowledge infrastructure to make your agents smarter\. Search, scrape and access 550\+ data providers through one API\. | [26/11/2026 01:17 · 68291b7](https://github.com/martinlofranodeoliveira/firecrawl/commit/68291b7a8c27d60b848a58f26e271be808912735) |
 | [dsh\-superagent\-prototype](https://github.com/martinlofranodeoliveira/dsh-superagent-prototype) | Towards a More Autonomous Agent System | [31/10/2026 12:06 · 8c32a9d](https://github.com/martinlofranodeoliveira/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4) |
 | [deepseek\-harness](https://github.com/martinlofranodeoliveira/deepseek-harness) | DeepSeek Harness: Everything is a Plugin\. | [22/11/2026 08:50 · 4b399c3](https://github.com/martinlofranodeoliveira/deepseek-harness/commit/4b399c39a6d1479cd84ca591b4d7c88e24d38a96) |
-| [preparo\-paineis\-exposicao](https://github.com/martinlofranodeoliveira/preparo-paineis-exposicao) | Acompanhe a disponibilidade de painéis e suportes por área e localize conjuntos sem mapa de montagem\. | [23/11/2026 22:12 · eaa7197](https://github.com/martinlofranodeoliveira/preparo-paineis-exposicao/commit/eaa7197b465f2c50c72435d986849aebf9f55513) |
 
 <!-- PUBLIC-PROJECTS:END -->
 
