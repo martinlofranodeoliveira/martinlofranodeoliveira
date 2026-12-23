@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T10:28:20.130069Z",
+  "collectedAt": "2026-12-23T20:47:04.538464Z",
   "login": "martinlofranodeoliveira",
   "publicRepositoryCount": 352,
   "repositories": [
@@ -4523,7 +4523,7 @@
       "description": "Martin Lofrano | LOFRANO TECNOLOGIA — software sob medida, inteligência artificial, automação e integração de sistemas para empresas.",
       "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira",
       "createdAt": "2025-11-21T01:16:39Z",
-      "pushedAt": "2026-12-23T01:29:24Z",
+      "pushedAt": "2026-12-23T10:28:44Z",
       "isFork": false,
       "isArchived": false,
       "isPrivate": false,
@@ -4533,9 +4533,9 @@
       "defaultBranchRef": {
         "name": "main",
         "target": {
-          "oid": "289beded70cc66d7906136b19322914744d0a763",
-          "committedDate": "2026-12-23T01:29:23Z",
-          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/289beded70cc66d7906136b19322914744d0a763"
+          "oid": "9eaa8cbc299814de850ccfe1898b70d0802b0206",
+          "committedDate": "2026-12-23T10:28:42Z",
+          "url": "https://github.com/martinlofranodeoliveira/martinlofranodeoliveira/commit/9eaa8cbc299814de850ccfe1898b70d0802b0206"
         }
       }
     },
