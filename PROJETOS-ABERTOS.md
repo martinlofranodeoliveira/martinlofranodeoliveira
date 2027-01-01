@@ -9,7 +9,7 @@ Código, ferramentas e exemplos públicos. Consulte o README de cada repositóri
 <!-- PUBLIC-PROJECTS:BEGIN -->
 ## Repositórios públicos · atualização automática
 
-**352 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **01/01/2027 às 11:27 UTC**.
+**352 repositórios públicos próprios**, incluindo forks e arquivados quando existirem. Metadados consultados no GitHub em **01/01/2027 às 21:44 UTC**.
 
 Os oito repositórios criados mais recentemente, com o último commit da branch padrão. As coleções abaixo têm curadoria manual; as validações técnicas estão em [EVIDENCIAS.md](EVIDENCIAS.md).
 
